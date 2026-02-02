@@ -1,0 +1,42 @@
+/* requirement: selector on an HTML tag */
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  line-height: 1.5;
+}
+
+/* requirement: id selector */
+#top {
+  padding: 24px;           /* box model */
+  border-bottom: 1px solid #ddd;
+}
+
+/* requirement: class used on 2+ elements */
+.section {
+  padding: 20px;           /* box model */
+  margin: 16px;            /* box model */
+  border: 1px solid #eee;
+  border-radius: 12px;
+}
+
+.muted {
+  color: #666;
+}
+
+.note {
+  font-size: 0.95rem;
+}
+
+.profile-img {
+  width: 220px;
+  margin-top: 12px;
+  border-radius: 10px;
+  border: 1px solid #ddd;
+}
+
+/* requirement: a hover color change */
+a:hover {
+  color: #d14;
+  text-decoration: underline;
+}
+
